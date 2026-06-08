@@ -24,5 +24,5 @@ if vim.fn.has("nvim-0.11") == 1 and vim.lsp.config then
   })
 end
 
-vim.lsp.enable({ "lua_ls", "pyright", "ts_ls", "rust-analyzer"})
+vim.lsp.enable({ "lua_ls", "pyright", "ts_ls", "rust-analyzer", "bashls"})
 
