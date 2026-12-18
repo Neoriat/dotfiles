@@ -1,0 +1,4 @@
+#!/bin/bash 
+pkill -x xwinwrap 
+pkill -x mpv
+xwinwrap -g 1368x768+0+0 -ov -ni  -b -nf -un -argb  -- mpv -wid WID --loop-file=inf --no-audio --no-osc -osd-bar --hwdec=auto --panscan=1.0 --video-unscaled=no --keepaspect=no  /home/Neoriat/Videos/Wallpapers/interstellar-space-live-wallpaper-black-hole-planet-ultra-wallsflow-com.mp4

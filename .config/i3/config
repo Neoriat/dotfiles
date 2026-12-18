@@ -210,6 +210,7 @@ exec --no-startup-id rclone mount Drive:/Drive-Arch ~/Drive
 
 # exec --no-startup-id feh --bg-scale ~/Pictures/'background 2.png' 
 
+exec_always --no-startup-id /home/Neoriat/.local/bin/live-wallpaper 
 
 exec --no-startup-id  xrandr --output VGA-0  --mode 1368x768
 
